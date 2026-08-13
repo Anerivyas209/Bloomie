@@ -1,0 +1,84 @@
+/* style.css - clean minimal styles for Boomie */
+:root{
+  --bg:#fff;
+  --muted:#7a6f6f;
+  --accent:#c78b83; /* soft rose */
+  --accent-2:#f5eaea;
+  --text:#222;
+  --radius:12px;
+  --card:#fff;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:28px}
+.site-header{border-bottom:1px solid #f0e9e9;background:var(--bg)}
+.nav-row{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.brand{display:flex;align-items:center}
+.logo{height:56px}
+.logo-sm{height:40px}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:var(--text);text-decoration:none;padding:8px 6px;border-radius:8px}
+.nav a:hover{background:var(--accent-2)}
+.menu-btn{display:none;background:transparent;border:0;font-size:20px}
+
+.hero{padding:60px 0}
+.hero-inner{display:flex;gap:40px;align-items:center}
+.hero-copy{max-width:520px}
+.hero h1{font-size:38px;margin:0 0 12px}
+.lead{color:var(--muted);font-size:16px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-outline{border:1px solid #eee;color:var(--text)}
+.hero-visual img{max-width:360px;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,0.06)}
+
+.featured h2,.about-brief h2,.why h2{margin-top:10px}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:20px}
+.card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:0 6px 18px rgba(12,10,10,0.04);display:flex;flex-direction:column}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+.card h3{margin:12px 0 8px;font-size:18px}
+.card p{color:var(--muted);font-size:14px;margin:0 0 12px}
+.price{font-weight:600;margin-bottom:8px}
+.card .actions{margin-top:auto}
+.card .actions .btn{width:100%}
+
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.why-item{background:var(--accent-2);padding:18px;border-radius:12px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.about-visual img{width:100%;border-radius:12px}
+
+.cta-final{padding:40px 0;text-align:center}
+
+.muted{color:var(--muted)}
+.center{text-align:center}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.5);display:none;align-items:center;justify-content:center;padding:20px}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{background:#fff;border-radius:12px;padding:18px;max-width:760px;width:100%;position:relative}
+.modal-close{position:absolute;right:12px;top:8px;border:0;background:transparent;font-size:28px}
+
+/* contact form */
+.contact-form{max-width:640px}
+.contact-form label{display:block;margin-top:12px;margin-bottom:6px}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee}
+.form-row{display:flex;gap:16px;align-items:center;margin-top:12px}
+
+/* accordion */
+.accordion .item{border-bottom:1px solid #f0e9e9;padding:12px 0}
+.accordion button{width:100%;text-align:left;background:transparent;border:0;padding:10px 0;font-size:16px}
+.accordion .panel{padding:8px 0;color:var(--muted);display:none}
+.accordion .panel.open{display:block}
+
+/* responsiveness */
+@media(max-width:900px){
+  .hero-inner{flex-direction:column}
+  .about-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  .nav{display:none}
+  .menu-btn{display:block}
+}
+
+/* small utilities */
+.hint{font-size:13px;color:var(--muted)}

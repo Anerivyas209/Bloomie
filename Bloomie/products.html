@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Products — Boomie</title>
+  <meta name="description" content="Browse Boomie's curated collection — minimal, premium jewellery. Four signature pieces available.">
+  <meta name="keywords" content="Boomie products, jewellery collection, minimal necklace, earrings">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand"><img src="images/logo.png" alt="Boomie logo" class="logo"></a>
+      <nav class="nav" id="mainNav2">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn2" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container products-page">
+    <h1>Products</h1>
+    <p class="lead">A curated edit of 4 signature pieces.</p>
+    <div id="productGrid" class="product-grid"></div>
+  </main>
+
+
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose2">×</button>
+      <div class="modal-body" id="modalBody2"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

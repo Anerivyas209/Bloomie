@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Boomie</title>
+  <meta name="description" content="Contact Boomie — questions about products, orders or partnerships. Get in touch via the form.">
+  <meta name="keywords" content="contact Boomie, customer service, enquiries">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand"><img src="images/logo.png" alt="Boomie logo" class="logo"></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn4" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact</h1>
+    <p class="lead">Questions, collaborations or custom orders? Send a message and we'll reply within 48 hours.</p>
+
+    <form id="contactForm" class="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <div class="form-row">
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="muted">Or email us at <a href="mailto:hello@boomie.example">hello@boomie.example</a></p>
+      </div>
+
+      <div id="formMsg" class="muted"></div>
+    </form>
+  </main>
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>

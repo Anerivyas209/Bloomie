@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Boomie — Modern Jewellery for Everyday | Home</title>
+  <meta name="description" content="Boomie — modern, minimal jewellery crafted to elevate everyday style. Shop premium, approachable pieces designed with care.">
+  <meta name="keywords" content="Boomie, jewellery, minimal jewellery, fashion accessories, premium jewellery">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Boomie logo" class="logo">
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Bloom with elegance</h1>
+          <p class="lead">Soft, minimal jewellery designed for modern lives. Thoughtful details, timeless appeal.</p>
+          <p><a href="products.html" class="btn btn-primary">Shop Now</a></p>
+        </div>
+        <div class="hero-visual">
+          <img src="images/product1.png" alt="Featured jewellery product"/>
+        </div>
+      </div>
+    </section>
+
+    <section class="container featured">
+      <h2>Featured Products</h2>
+      <div id="featuredProducts" class="product-grid"></div>
+      <p class="center"><a href="products.html" class="btn btn-outline">View all products</a></p>
+    </section>
+
+    <section class="container about-brief">
+      <h2>About Boomie</h2>
+      <p>Boomie crafts minimal, premium jewellery that feels personal. Each piece is designed to be worn every day — effortlessly elevating your moments.</p>
+    </section>
+
+    <section class="container why">
+      <h2>Why Boomie</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <h3>Thoughtful Design</h3>
+          <p>Every piece blends classic silhouettes with subtle, modern details.</p>
+        </div>
+        <div class="why-item">
+          <h3>Quality Materials</h3>
+          <p>Durable finishes and careful assembly for pieces that last.</p>
+        </div>
+        <div class="why-item">
+          <h3>Approachable Luxury</h3>
+          <p>Premium looks without pretense — created for real life.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container cta-final">
+      <h2>Ready to explore</h2>
+      <p><a href="products.html" class="btn btn-primary">Shop the collection</a></p>
+    </section>
+  </main>
+
+
+  <!-- Product modal -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
